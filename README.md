@@ -2,7 +2,7 @@
 
 A lightweight IT helpdesk ticketing system — built to demonstrate practical full-stack engineering applied to a real IT operations problem (ticket intake, triage, and resolution workflows).
 
-**Live demo:** _add your deployed Vercel URL here once deployed_
+**Live demo:** https://deskhub-theta.vercel.app/
 
 ## Why I built this
 
